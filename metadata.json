@@ -1,0 +1,6 @@
+{
+  "name": "THANGAMEY ❤️",
+  "description": "An interactive romantic pixel-art surprise journey crafted with floating hearts, Tamil lyrics, and a Minecraft particle portrait reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
